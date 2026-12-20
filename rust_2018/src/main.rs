@@ -1,20 +1,11 @@
-mod day01;
-
-use std::{fs, io::Read};
+use std::env;
 
 fn main() {
-    let mut data = String::new();
-    {
-        let file = fs::File::open("./src/day01.txt");
-        if let Err(err) = file {
-            println!("{err}");
-            return;
-        }
-        let _ = file.unwrap().read_to_string(&mut data);
+    let args: Vec<String> = env::args().collect();
+    if args.len() != 2 {
+        println!("USAGE: day[0X]");
+        return;
     }
 
-    let (star1, star2) = day01::solve(&data);
-    println!("Day #1");
-    println!("Star 1:\t{star1}");
-    println!("Star 2:\t{star2}");
+    rust_2018::run(&args[1]);
 }

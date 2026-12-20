@@ -1,0 +1,8 @@
+   0.031855400s  INFO prepare_target{force=false package_id=rust_2020 v0.1.0 (E:\AdventOfCode\rust_2020) target="rust_2020"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust_2020 v0.1.0 (E:\AdventOfCode\rust_2020)/Check { test: false }/TargetInner { name: "rust_2020", doc: true, ..: with_path("E:\\AdventOfCode\\rust_2020\\src\\main.rs", Edition2024) }
+   0.031903000s  INFO prepare_target{force=false package_id=rust_2020 v0.1.0 (E:\AdventOfCode\rust_2020) target="rust_2020"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.032774000s  INFO prepare_target{force=false package_id=rust_2020 v0.1.0 (E:\AdventOfCode\rust_2020) target="rust_2020"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust_2020 v0.1.0 (E:\AdventOfCode\rust_2020)/Check { test: true }/TargetInner { name: "rust_2020", doc: true, ..: with_path("E:\\AdventOfCode\\rust_2020\\src\\main.rs", Edition2024) }
+   0.032819600s  INFO prepare_target{force=false package_id=rust_2020 v0.1.0 (E:\AdventOfCode\rust_2020) target="rust_2020"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+    Checking rust_2020 v0.1.0 (E:\AdventOfCode\rust_2020)
+error: could not compile `rust_2020` (bin "rust_2020") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `rust_2020` (bin "rust_2020" test) due to 1 previous error

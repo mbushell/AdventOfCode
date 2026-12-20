@@ -1,6 +1,5 @@
 const file = require("path").basename(__filename);
 
-
 require('node:fs').readFile(file.replace(".js", ".txt"),
   'utf8', (err, data) => solve2(data.trim())
 );
